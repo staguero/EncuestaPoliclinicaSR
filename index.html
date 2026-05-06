@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encuesta Policlínica San Rafael</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+        
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Roboto', system-ui, sans-serif;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9f0f7 100%);
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #333;
+        }
+        
+        .container {
+            text-align: center;
+            max-width: 520px;
+            padding: 40px 30px;
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        .logo {
+            width: 180px;
+            margin-bottom: 25px;
+        }
+        
+        h1 {
+            color: #1e3a8a;
+            font-size: 28px;
+            margin: 0 0 12px 0;
+        }
+        
+        p {
+            color: #555;
+            font-size: 18px;
+            line-height: 1.5;
+            margin-bottom: 35px;
+        }
+        
+        .loader {
+            width: 60px;
+            height: 60px;
+            border: 5px solid #e2e8f0;
+            border-top: 5px solid #1e3a8a;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin: 30px auto;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: #1e3a8a;
+            color: white;
+            padding: 14px 32px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 17px;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(30, 58, 138, 0.3);
+        }
+        
+        .btn:hover {
+            background: #2c5282;
+            transform: translateY(-3px);
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        footer {
+            margin-top: 40px;
+            color: #888;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Cambia esta URL por el logo de la policlínica -->
+        <img src="https://www.policlinicasanrafael.com/wp-content/uploads/2015/10/policlinica_logo.png" 
+             alt="Policlínica San Rafael" 
+             class="logo"
+             onerror="this.src='https://via.placeholder.com/180x80/1e3a8a/ffffff?text=POLICLÍNICA'">
+
+        <h1>Encuesta de Satisfacción</h1>
+        <p>Estamos redirigiéndote al formulario de satisfacción de la Policlínica San Rafael.</p>
+        
+        <div class="loader"></div>
+        
+        <a href="https://forms.gle/WMqMbQ5C6Njcs9oeA" class="btn" id="boton">
+            Ir al formulario ahora
+        </a>
+        
+        <footer>
+            Policlínica San Rafael • Gracias por tu opinión
+        </footer>
+    </div>
+
+    <script>
+        // ←←← CAMBIA ESTA URL CADA VEZ QUE QUIERAS ACTUALIZAR EL FORMULARIO
+        const nuevaUrl = "https://forms.gle/WMqMbQ5C6Njcs9oeA";
+        
+        // Redirección automática después de 2.5 segundos
+        setTimeout(() => {
+            window.location.href = nuevaUrl;
+        }, 2500);
+        
+        // También funciona si hacen clic en el botón
+        document.getElementById("boton").href = nuevaUrl;
+    </script>
+</body>
+</html>
